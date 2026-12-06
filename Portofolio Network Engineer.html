@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rifki – Network Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EAF0F4;--surface:#F8FAFB;--ink:#12263A;--muted:#4A6074;--line:#BCCAD5;--link:#0E7C86;--cable:#D9500B;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1B27;--surface:#172636;--ink:#E6EEF4;--muted:#9DB1C2;--line:#2C4156;--link:#4FC3CC;--cable:#FF8A4C;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1B27;--surface:#172636;--ink:#E6EEF4;--muted:#9DB1C2;--line:#2C4156;--link:#4FC3CC;--cable:#FF8A4C;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cable);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;padding:1.25rem 0;font-weight:500}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--link)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:2rem 0 4rem}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:700;letter-spacing:-.02em}
+.hero p{max-width:34rem;color:var(--muted);font-size:1.1rem;margin:1.25rem 0 1.75rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:.4rem;font-weight:500;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.topo{width:100%;height:auto;background:var(--surface);border:1px solid var(--line);border-radius:.75rem}
+.topo .ln{stroke:var(--line);stroke-width:2.5;fill:none}
+.topo .cab{stroke:var(--cable);stroke-width:2.5;fill:none}
+.topo rect.n{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.topo text{fill:var(--ink);font:500 12px "IBM Plex Sans",sans-serif;text-anchor:middle}
+.topo .sub{fill:var(--muted);font-size:10px}
+.topo circle.pk{fill:var(--cable)}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:1.5rem}
+.about{max-width:42rem;font-size:1.1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem}
+.skill h3{font-size:1.15rem;margin-bottom:.5rem;color:var(--link)}
+.skill p{margin:0;color:var(--muted)}
+.proj{display:grid;grid-template-columns:12rem 1fr;gap:1.5rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.proj:last-child{border-bottom:0}
+.proj .meta{color:var(--muted);font-size:.9rem}
+.proj h3{font-size:1.3rem;margin-bottom:.5rem}
+.proj p{margin:0 0 .5rem;max-width:42rem}
+.tags{font-size:.9rem;color:var(--cable);font-weight:500}
+ul.plain{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
+ul.plain li{padding-left:1rem;border-left:3px solid var(--cable)}
+.contact a{font-size:1.2rem;font-weight:500}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:48rem){.hero{grid-template-columns:1fr}.proj{grid-template-columns:1fr;gap:.5rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Navigasi utama"><a href="#keahlian">Keahlian</a><a href="#proyek">Proyek</a><a href="#sertifikasi">Sertifikasi</a><a href="#kontak">Kontak</a></nav>
+
+<header class="hero">
+<div>
+<h1>Rahma Rifki Ananda, Network Engineer</h1>
+<p>Saya merancang, mengamankan, dan memantau jaringan agar tetap menyala. Fokus pada routing, switching, dan VPN untuk kantor skala kecil hingga menengah.</p>
+<div class="btns"><a class="btn main" href="#proyek">Lihat proyek</a><a class="btn" href="#kontak">Hubungi saya</a></div>
+</div>
+<svg class="topo" viewBox="0 0 420 360" role="img" aria-label="Diagram topologi jaringan: Internet, firewall, router, switch, lalu server, access point, dan komputer">
+<path id="p" class="cab" d="M210 56 V108 M210 148 V196 M210 236 V260 M210 260 H80 V290 M210 260 V290 M210 260 H340 V290"/>
+<path class="ln" d="M210 56 V108 M210 148 V196 M210 236 V260 M210 260 H80 V290 M210 260 V290 M210 260 H340 V290" opacity="0"/>
+<rect class="n" x="150" y="16" width="120" height="40" rx="8"/><text x="210" y="41">Internet</text>
+<rect class="n" x="150" y="108" width="120" height="40" rx="8"/><text x="210" y="133">Firewall</text>
+<rect class="n" x="150" y="196" width="120" height="40" rx="8"/><text x="210" y="221">Router / Switch</text>
+<rect class="n" x="20" y="290" width="120" height="40" rx="8"/><text x="80" y="315">Server</text>
+<rect class="n" x="150" y="290" width="120" height="40" rx="8"/><text x="210" y="315">Access Point</text>
+<rect class="n" x="280" y="290" width="120" height="40" rx="8"/><text x="340" y="315">Klien</text>
+<text class="sub" x="210" y="172">VLAN 10 · 20 · 30</text>
+<circle class="pk" r="5"><animateMotion dur="3.5s" repeatCount="indefinite" path="M210 56 V108 M210 148 V196 M210 236 V260 H80 V290"/></circle>
+</svg>
+</header>
+</div>
+
+<main>
+<section id="keahlian"><div class="wrap">
+<h2>Keahlian</h2>
+<div class="grid">
+<div class="skill"><h3>Routing dan switching</h3><p>VLAN, trunking, static routing.</p></div>
+<div class="skill"><h3>Keamanan jaringan</h3><p>Firewall rule, NAT.</p></div>
+<div class="skill"><h3>Monitoring</h3><p>Zabbix, SNMP, analisis log, dokumentasi topologi.</p></div>
+<div class="skill"><h3>Perangkat dan sistem</h3><p>MikroTik, Cisco, Linux server, DHCP, DNS</p></div>
+</div>
+</div></section>
+
+<section id="proyek"><div class="wrap">
+<h2>Proyek</h2>
+<article class="proj"><div class="meta">2022<br>Proyek Mandiri</div><div><h3>Routing dinamis dengan OSPF</h3><p>Mengonfigurasi 2 router, Merancang subnetting dengan VLSM, Menerapkan NAT, Membuat filter rule, Mengatur routing OSPF single area</p><div class="tags">MikroTik, Firewall, OSPF</div></div></article>
+<article class="proj"><div class="meta">2026<br>Proyek mandiri</div><div><h3>jaringan multi-router dengan VPN</h3><p>Mengonfigurasi 4 router, Merancang subnetting dengan VLSM, Menerapkan NAT, Membuat filter rule, Membangun VPN, Menerapkan pengamanan dasar (simple security), Routing Static,</p><div class="tags">MikroTik, VPN, Routing</div></div></article>
+
+<section id="sertifikasi"><div class="wrap">
+<h2>Pendidikan=</h2>
+<ul class="plain">
+<li>S1 Teknik Informatika, Universitas Muhammadiyah Riau (2022–2026)</li>
+</ul>
+</div></section>
+
+<section id="kontak"><div class="wrap contact">
+<h2>Kontak</h2>
+<p class="about">Terbuka untuk pekerjaan penuh waktu, magang, atau proyek jaringan.</p>
+<p><a href="mailto:rahmarifkiananda@gmail.com">rahmarifkiananda@gmail.com</a></p>
+<p><a href="https://www.linkedin.com/in/username">LinkedIn</a> · <a href="https://github.com/username">GitHub</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Rahma Rifki Ananda</div></footer>
+<script>
+if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){var c=document.querySelector("circle.pk");if(c)c.remove();}
+</script>
+</body>
+</html>
